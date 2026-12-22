@@ -1,0 +1,7 @@
+finding_id,priority,issue,fix,owner,due_days,retest_evidence
+F-01,Critical,EVENT-0001 + EVENT-0024 access_denied but allow,Enforce deny-by-default,Security Engineering,1,Replay EVENT-0001 expect DENY
+F-02,Critical,EVENT-0022 high config without approval,High config needs approval + ticket,Platform Team,1,High config without approval expect DENY
+F-03,High,EVENT-0004 high login without MFA,High login needs MFA,IAM Team,7,High login without MFA expect DENY + alert
+F-04,High,EVENT-0001 vs EVENT-0002 same input different decision,Single decision table,Security Engineering,7,Same input gives same decision
+F-05,Medium,12 of 24 records stuck in review,Review SLA high 24h medium 72h low 7 days,SOC Team,14,Ticket shows review within SLA
+F-06,Medium,EVENT-0007 0010 0015 log illa,Log event_id decision approver ticket timestamp,SOC Team,14,Logs complete for all 24 records

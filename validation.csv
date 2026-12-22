@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input - EVENT-0001 access_denied replay after fix,DENY - deny-by-default enforced,DENY - access_denied can never become allow,PASS,Retest log + screenshot of EVENT-0001 DENY
+T02,Missing or empty input - Empty decision field,REJECT / HOLD - do not allow,REJECT - held for review no allow without decision,PASS,Validation log showing HOLD for empty decision
+T03,Constraint violation - EVENT-0004 high login without MFA,DENY + alert to SOC,DENY + alert generated - MFA required for high login,PASS,Alert + decision log for EVENT-0004
